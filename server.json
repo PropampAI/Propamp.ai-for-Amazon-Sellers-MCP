@@ -3,16 +3,16 @@
   "name": "ai.propamp/mcp",
   "title": "Propamp.ai",
   "description": "Connect your Amazon Seller Central data to Claude, Codex, Cursor, and other AI tools via MCP.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://propamp.ai/mcp-server",
   "repository": {
-    "url": "https://github.com/PropampAI/Propamp.ai-for-Amazon-Sellers-MCP-",
+    "url": "https://github.com/PropampAI/Propamp.ai-for-Amazon-Sellers-MCP",
     "source": "github"
   },
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.propamp.ai/mcp"
+      "url": "https://mcp.propamp.ai/mcp/search"
     },
     {
       "type": "sse",

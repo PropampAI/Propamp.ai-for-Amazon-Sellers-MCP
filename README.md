@@ -23,7 +23,7 @@ PROPAMP AI is an Amazon FBA profit dashboard and inventory management platform b
 
 - A PROPAMP AI account ([sign up free at propamp.ai](https://www.propamp.ai))
 - Amazon Seller Central connected on the PROPAMP AI platform
-- 2 weeks free trial, no credit card required
+- PROPAMP AI is free, and the MCP server is included. No credit card required
 
 ### Connect to Claude / Cowork
 
